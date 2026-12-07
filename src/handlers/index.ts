@@ -31,6 +31,9 @@ import {
   handleCreateFolder,
 } from "./callbacks/folderSaveCallback";
 import { renameFolderCallback } from "./callbacks/renameFolderCallback";
+import { recipesCallback } from "./callbacks/recipesCallback";
+import { viewRecipesCallback } from "./callbacks/recipeViewCallback";
+import { addRecipeCallback } from "./callbacks/recipeAddCallback";
 import {
   shopCallback,
   shopToggleCallback,
@@ -72,6 +75,9 @@ export function registerHandlers() {
   bot.callbackQuery(/^save_to_folder_.+/, handleSaveToFolder);
   bot.callbackQuery("no_folder", handleNoFolder);
   bot.callbackQuery("create_folder", handleCreateFolder);
+
+  // Callback'и для рецептов
+  bot.callbackQuery("recipes", recipesCallback);
 
   // Callback'и для списка продуктов
   bot.callbackQuery("answer_shop", shopCallback);

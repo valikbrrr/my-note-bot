@@ -5,4 +5,6 @@ export const mainKeyboard = new InlineKeyboard()
   .row()
   .text("📂 Список папок", "list_folders")
   .row()
-  .text("🛒 Создать список продуктов", "answer_shop");
+  .text("🛒 Создать список продуктов", "answer_shop")
+  .row()
+  .text("🍪 Рецепты", "recipes");
